@@ -37,16 +37,16 @@
     "glob": "14.0.6"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
-    "@rollup/plugin-commonjs": "29.0.3",
-    "@rollup/plugin-json": "6.1.0",
+    "@biomejs/biome": "2.6.10",
+    "@rollup/plugin-commonjs": "29.1.0",
+    "@rollup/plugin-json": "6.2.0",
     "@rollup/plugin-node-resolve": "16.0.3",
     "@rollup/plugin-typescript": "12.3.1",
     "@types/node": "26.6.11",
     "@vitest/coverage-v8": "5.1.2",
     "@vitest/ui": "5.1.2",
-    "lefthook": "2.2.4",
-    "rollup": "4.68.8",
+    "lefthook": "2.3.1",
+    "rollup": "4.70.0",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
