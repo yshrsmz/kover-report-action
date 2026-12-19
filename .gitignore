@@ -150,3 +150,5 @@ lib/
 .claude/settings.local.json
 
 *.local.md
+
+.DS_Store
